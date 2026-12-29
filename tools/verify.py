@@ -379,6 +379,20 @@ def main():
         check("390 px hides nav links (responsive spec)", b.ev("getComputedStyle(document.getElementById('nav-links')).display") == "none")
         for name in ("shot_390.png", "shot_768.png", "shot_1440.png"):
             check("evidence exists: " + name, os.path.isfile(os.path.join(EVID, name)))
+
+        # ---- round-2 additions: accessibility, reduced motion, docs, edge ----
+        css_txt = open(os.path.join(ROOT, "solution", "styles.css"), encoding="utf-8").read()
+        rd_txt = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
+        check("a11y: CSS defines :focus-visible styles", ":focus-visible" in css_txt)
+        check("a11y: CSS honours prefers-reduced-motion", "prefers-reduced-motion" in css_txt)
+        check("a11y: page exposes keyboard-focusable controls", b.ev("document.querySelectorAll('button, a[href], input, select, textarea, [tabindex]').length") > 0)
+        check("docs: README embeds a screenshot", "![" in rd_txt and "evidence/" in rd_txt)
+        check("docs: README has a known-limits section", "已知边界" in rd_txt)
+
+        b.go(base + "?tab=bogus")
+        check("edge: unknown ?tab falls back to overview",
+              b.ev("window.__app.state().tab") == "overview" and b.ev("document.getElementById('app-figure-value').textContent") == "¥2,480,600")
+
     finally:
         b.close()
         srv.shutdown()

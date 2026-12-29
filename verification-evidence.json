@@ -1,7 +1,7 @@
 {
  "task": "qingming-finance-replica",
- "checks_total": 85,
- "passed": 85,
+ "checks_total": 91,
+ "passed": 91,
  "all_passed": true,
  "checks": [
   {
@@ -426,6 +426,36 @@
   },
   {
    "name": "evidence exists: shot_1440.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a11y: CSS defines :focus-visible styles",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a11y: CSS honours prefers-reduced-motion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a11y: page exposes keyboard-focusable controls",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "docs: README embeds a screenshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "docs: README has a known-limits section",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "edge: unknown ?tab falls back to overview",
    "ok": true,
    "detail": ""
   }
