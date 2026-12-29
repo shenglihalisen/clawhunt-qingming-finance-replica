@@ -392,7 +392,7 @@
   {
    "name": "deterministic screenshot: two loads share SHA-256",
    "ok": true,
-   "detail": "('e6ada95c38c59d1f', 'e6ada95c38c59d1f')"
+   "detail": "('5939613954c22580', '5939613954c22580')"
   },
   {
    "name": "reference.png similarity >= 0.995",
@@ -431,7 +431,7 @@
   }
  ],
  "reference_similarity": 1.0,
- "determinism_sha256": "e6ada95c38c59d1f34d9c6bf62610f19cfa3060ee7a0381561da637d24104899",
+ "determinism_sha256": "5939613954c2258002ba43e4ef327284000665e5db5bb25ba5cf6080c37d12f1",
  "layout_selectors": 24,
  "tolerance_px": 1.0,
  "max_box_deviation_px": 0.0
