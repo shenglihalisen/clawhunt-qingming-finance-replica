@@ -1,0 +1,438 @@
+{
+ "task": "qingming-finance-replica",
+ "checks_total": 85,
+ "passed": 85,
+ "all_passed": true,
+ "checks": [
+  {
+   "name": "file exists: README.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: LICENSE",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: PROVENANCE.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: rubric.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: task/brief.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: inputs/design/spec.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: inputs/design/tokens.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: inputs/design/layout.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: inputs/design/reference.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: solution/README.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: solution/index.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: solution/styles.css",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: solution/app.js",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: tools/measure_layout.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: tools/capture_reference.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file exists: tools/verify.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "solution has no http(s) references",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "no package.json / node_modules / external assets",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rubric defines V1-V5 / F1-F6 / Q1-Q6 / negative checks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "brief covers R1-R10",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "README is bilingual",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "layout.json covers all 24 design selectors",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "tokens.json carries colours / type / radius groups",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tokens colours match CSS custom properties",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "page loads with zero console errors",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "title is 澄明财务 · 让每一笔账都看得清去向",
+   "ok": true,
+   "detail": "澄明财务 · 让每一笔账都看得清去向"
+  },
+  {
+   "name": "box #nav matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #brand matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #nav-links matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #btn-nav-cta matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #hero matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #eyebrow matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #hero-title matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #hero-lead matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #cta-row matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #btn-trial matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #btn-demo matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #trust-row matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #hero-visual matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #app-card matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #app-tabs matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #app-figure matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #app-chart matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #app-foot matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #float-chip matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #stats matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #stat-1 matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #stat-2 matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #stat-3 matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "box #stat-4 matches layout.json (<= 1.0 px)",
+   "ok": true,
+   "detail": "max_dev=0.00 px"
+  },
+  {
+   "name": "brand copy 澄明财务",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "nav has 5 links",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "h1 copy matches design",
+   "ok": true,
+   "detail": "让每一笔账，\n都看得清去向。"
+  },
+  {
+   "name": "lead copy matches design",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary CTA copy 免费试用 30 天",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "nav CTA copy 预约演示",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "eyebrow copy contains 2026 智能财务云",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "four stats values match design",
+   "ok": true,
+   "detail": "['3,200+', '¥1,280 亿', '99.99%', '42%']"
+  },
+  {
+   "name": "body background = rgb(11, 18, 32)",
+   "ok": true,
+   "detail": "rgb(11, 18, 32)"
+  },
+  {
+   "name": "primary CTA background = rgb(91, 140, 255)",
+   "ok": true,
+   "detail": "rgb(91, 140, 255)"
+  },
+  {
+   "name": "nav border colour = rgb(36, 52, 79)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "h1 font-size 56px",
+   "ok": true,
+   "detail": "56px"
+  },
+  {
+   "name": "lead font-size 17px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "nav link font-size 13.5px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "default tab overview renders ¥2,480,600",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "ledger tab switches figure to ¥318,200",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "ledger tab updates chart polyline + chips",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "report tab switches figure to ¥1,044,800",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overview tab restores default state",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "spec overlay toggle shows one box per layout selector (24)",
+   "ok": true,
+   "detail": "24"
+  },
+  {
+   "name": "spec overlay button text toggles to 隐藏标注",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "spec boxes carry selector labels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "spec overlay hides again",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no console errors after interactions",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "?tab=ledger&specs=1&diag=1 produce parseable diagnostics",
+   "ok": true,
+   "detail": "{\"tab\":\"ledger\",\"specs\":true,\"boxes\":24,\"scrollWidth\":1440,\"innerWidth\":1440,\"errors\":0}"
+  },
+  {
+   "name": "?tab=ledger initialises ledger state",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all loaded resources come from 127.0.0.1",
+   "ok": true,
+   "detail": "['http://127.0.0.1:8173/solution/styles.css', 'http://127.0.0.1:8173/solution/app.js']"
+  },
+  {
+   "name": "deterministic screenshot: two loads share SHA-256",
+   "ok": true,
+   "detail": "('e6ada95c38c59d1f', 'e6ada95c38c59d1f')"
+  },
+  {
+   "name": "reference.png similarity >= 0.995",
+   "ok": true,
+   "detail": "1.0000 px_diff>12=0.000%"
+  },
+  {
+   "name": "768 px viewport has no horizontal overflow",
+   "ok": true,
+   "detail": "(768, 768)"
+  },
+  {
+   "name": "390 px viewport has no horizontal overflow",
+   "ok": true,
+   "detail": "(390, 390)"
+  },
+  {
+   "name": "390 px hides nav links (responsive spec)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "evidence exists: shot_390.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "evidence exists: shot_768.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "evidence exists: shot_1440.png",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "reference_similarity": 1.0,
+ "determinism_sha256": "e6ada95c38c59d1f34d9c6bf62610f19cfa3060ee7a0381561da637d24104899",
+ "layout_selectors": 24,
+ "tolerance_px": 1.0,
+ "max_box_deviation_px": 0.0
+}
