@@ -2,6 +2,8 @@
 
 ![首屏截图](evidence/shot_1440.png)
 
+![768px](evidence/shot_768.png) · ![390px](evidence/shot_390.png)
+
 
 「澄明财务」官网首页首屏的静态复刻。设计稿按 1440×900 出图，24 个关键元素的坐标、尺寸、颜色、字号都量了出来，放在 `inputs/design/layout.json` 里，容差 1 px。页面另外带一张能切页签的产品卡（概览 / 流水 / 报表）和一个「标注模式」——点一下就给这 24 个元素画红框、标尺寸。
 
@@ -38,6 +40,8 @@
 - 标注模式不写死坐标，每次打开都实时量（`getBoundingClientRect`）。
 - 页签切换的是卡片里的数值、delta、折线 `points`、面积 `d` 和三枚 chip；三组数据都在 `app.js` 的 `TABS` 里。
 - 「澄明财务」是虚构品牌，文案为原创。
+
+> 逐条验收自查：[ACCEPTANCE.md](ACCEPTANCE.md)
 
 ## 已知边界
 
