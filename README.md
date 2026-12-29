@@ -25,7 +25,7 @@
 
 | 项 | 结果 |
 |---|---|
-| `python tools/verify.py` | 91/91 |
+| `python tools/verify.py` | 95/95 |
 | 24 个选择器实时 `getBoundingClientRect` vs `layout.json` | 最大偏差 0.00 px（容差 1 px） |
 | 参考截图相似度 | 1.0000 |
 | 三个页签 / 标注模式 / URL 参数 | 全部通过 |
@@ -51,4 +51,4 @@ MIT。详见 `PROVENANCE.md`。
 
 ---
 
-**English.** A pixel-level replica of the 澄明财务 landing hero at 1440×900: nav, headline with gradient text, CTAs, a working product card with three tabs, a floating badge and a stats strip. 24 elements are checked against `inputs/design/layout.json` within 1 px, and a spec-overlay toggle outlines all of them with size labels. `python tools/verify.py` runs 91 checks. The brand and copy are fictional and original; MIT.
+**English.** A pixel-level replica of the 澄明财务 landing hero at 1440×900: nav, headline with gradient text, CTAs, a working product card with three tabs, a floating badge and a stats strip. 24 elements are checked against `inputs/design/layout.json` within 1 px, and a spec-overlay toggle outlines all of them with size labels. `python tools/verify.py` runs 95 checks. The brand and copy are fictional and original; MIT.

@@ -1,7 +1,7 @@
 {
  "task": "qingming-finance-replica",
- "checks_total": 91,
- "passed": 91,
+ "checks_total": 95,
+ "passed": 95,
  "all_passed": true,
  "checks": [
   {
@@ -456,6 +456,26 @@
   },
   {
    "name": "edge: unknown ?tab falls back to overview",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "markup: <html lang> and viewport meta present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "markup: no inline onclick handlers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "a11y: every control stays in the tab order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "stability: cycling all tabs keeps figure value populated",
    "ok": true,
    "detail": ""
   }

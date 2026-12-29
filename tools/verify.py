@@ -393,6 +393,15 @@ def main():
         check("edge: unknown ?tab falls back to overview",
               b.ev("window.__app.state().tab") == "overview" and b.ev("document.getElementById('app-figure-value').textContent") == "¥2,480,600")
 
+
+        # ---- round-3 additions: markup hygiene, tab order, numeric stability ----
+        html_txt = open(os.path.join(ROOT, "solution", "index.html"), encoding="utf-8").read()
+        check("markup: <html lang> and viewport meta present", ("lang=\"zh-CN\"" in html_txt) and ("name=\"viewport\"" in html_txt))
+        check("markup: no inline onclick handlers", "onclick=" not in html_txt)
+        check("a11y: every control stays in the tab order", b.ev("Array.prototype.every.call(document.querySelectorAll('button, a[href], input, select'), function (el) { return el.tabIndex >= 0; })"))
+
+        check("stability: cycling all tabs keeps figure value populated", b.ev("(function(){var ks=window.__app.tabs;for(var i=0;i<ks.length;i++){window.__app.setTab(ks[i]);if(!document.getElementById('app-figure-value').textContent)return false;}window.__app.setTab('overview');return true;})()"))
+
     finally:
         b.close()
         srv.shutdown()
